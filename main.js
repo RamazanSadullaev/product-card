@@ -5,6 +5,7 @@ import "./homework-10.js";
 import "./homework-11.js";
 import "./beauty-products.js"
 import "./cafe.js"
+
 // Покраска первой карточки
 const productCard = document.querySelector('.card')
 const cardColorButton = document.querySelector('#card-color-button')
